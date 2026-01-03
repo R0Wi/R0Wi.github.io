@@ -1,0 +1,21 @@
+.features {
+  display: flex;
+  align-items: center;
+  padding: 2.5rem 0;
+  width: 100%;
+}
+
+.featureSvg {
+  height: 120px;
+  width: 120px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.features .col {
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+}
+
+.features img, .featureSvg svg { display:block; margin: 0 auto 0.8rem; }
