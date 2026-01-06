@@ -1,0 +1,9 @@
+robin:
+  name: Robin Windey
+  title: Fullstack Developer
+  url: https://github.com/R0Wi
+  image_url: /img/profile.jpg
+  page: false
+  socials:
+    linkedin: https://www.linkedin.com/in/robin-windey-1a58411a5/
+    github: R0Wi
